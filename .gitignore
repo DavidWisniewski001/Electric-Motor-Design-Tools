@@ -1,0 +1,8 @@
+*.stl
+*.dxf
+*.mat
+*.gif
+*.csv
+octave-workspace
+*.asv
+*~
